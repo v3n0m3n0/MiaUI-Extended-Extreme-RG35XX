@@ -1,0 +1,52 @@
+MiaUI Extended Extreme (Anbernic RG35XX OG) — Third-Party Notices & Attributions
+=================================================================================
+
+This unofficial community firmware package builds directly upon the following
+open-source projects. Original copyright notices remain with their respective
+authors. This software is distributed WITHOUT ANY WARRANTY.
+
+Base Firmware & Frontend
+------------------------
+- MiaUI v3.0.0 / v3.0.2 (Anbernic RG35XX GPU CFW)
+  https://github.com/miaui-cfw/MiaUI-GPU-RG35XX
+- MinUI / picoarch concepts and frontend heritage
+  https://github.com/shauninman/MinUI
+- Koriki / RedOnion curated overlays & community assets
+- rcheevos (offline RetroAchievements support)
+  https://github.com/RetroAchievements/rcheevos
+
+Linux Kernel
+------------
+- s500_kernel (Linux 3.10.37 for Actions ATM7059 / Anbernic RG35XX)
+  https://github.com/rg35xx-cfw/s500_kernel
+  License: GPL-2.0
+
+Included Libretro Emulator Cores (20)
+-------------------------------------
+- PPSSPP (v2.0 + community patches) & PPSSPP Xtreme (Experimental): hrydgard & contributors (GPL-2.0+)
+- Yabadabadoo (Sega Saturn, v0.4): upstream Yabadabadoo / Yabause contributors (GPL-2.0+)
+- Parallel-N64 (Glide64): Libretro / Mupen64Plus contributors (GPL-2.0+)
+- MorpheusCast Xtreme (Dreamcast): KMFDManic / Flycast / Reicast contributors (GPL-2.0+)
+- PCSX-ReARMed (PlayStation): notaz / Libretro contributors (GPL-2.0+)
+- FBNeo (Arcade): FinalBurn Neo / KMFDManic contributors (Non-commercial / FBNeo license)
+- MAME 2003 Xtreme Amped (Arcade): MAME / KMFDManic contributors (GPL-2.0+)
+- gpSP (GBA): Exophase / Libretro contributors (GPL-2.0+)
+- mGBA (GBA): endrift & contributors (MPL-2.0)
+- Gambatte (GB/GBC): sinamas / Libretro contributors (GPL-2.0+)
+- FCEUmm (NES): FCEUX / Libretro contributors (GPL-2.0+)
+- Snes9x (SNES): Snes9x team / Libretro contributors (Non-commercial / Snes9x license)
+- ChimeraSNES (SNES): Libretro contributors (Non-commercial / Snes9x license)
+- Genesis Plus GX (MD/GG/SMS/CD): Eke-Eke / Libretro contributors (Non-commercial / GPL)
+- PicoDrive (MD/32X/CD/SMS/GG): notaz / irixxxx / Libretro contributors (MAME / GPL-compatible)
+- Mednafen PCE Fast (PC Engine): Mednafen / Libretro contributors (GPL-2.0+)
+- Mednafen VB (Virtual Boy): Mednafen / Libretro contributors (GPL-2.0+)
+- Mednafen WSwan (WonderSwan): Mednafen / Libretro contributors (GPL-2.0+)
+- Fake-08 (PICO-8): jtothebell / Libretro contributors (MIT)
+
+Corresponding Source
+--------------------
+Source code, kernel configuration, patches, and build scripts for modifications
+made in MiaUI Extended Extreme are provided in the release asset:
+  MiaUI-Extended-Extreme-src_v1.0.0.tar.gz
+
+No copyrighted ROMs, BIOS files, or commercial game assets are included.
